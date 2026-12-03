@@ -13,7 +13,7 @@ aliases:
       </div>
       <div style="display: block; width: 280px; padding: 23px;">
         <span style="font-size: 28px;">Fibra bitstream</span><br>
-        <span style="font-size: 48px; font-weight: bold;">27€</span> <span style="font-size: 22px">/ mes</span>
+        <span style="font-size: 48px; font-weight: bold;">27€</span><span style="font-size: 36px;"><sup>*</sup></span> <span style="font-size: 22px">/ mes</span>
         <br>
         <br>
         <ul style="list-style: none;">
@@ -23,6 +23,8 @@ aliases:
             <li style="margin-left: 0">Tria router (opcional)</li>
         </ul>
         <br><small><b>Alta gratuïta</b>. Inclou instal·lació i router. Velocitat fins a 1000 Mbps.</small>
+        <br>
+        <br><small>* Si només hi ha cobertura NEBA, el cost del bistream serà de <u>33€/mes</u>.</small>
         <br>
       </div>
     </div>
