@@ -24,7 +24,7 @@ aliases:
         </ul>
         <br><small><b>Alta gratuïta</b>. Inclou instal·lació i router. Velocitat fins a 1000 Mbps.</small>
         <br>
-        <br><small>* Si només hi ha cobertura NEBA, el cost del bistream serà de <u>33€/mes</u>.</small>
+        <br><small>* Si només hi ha cobertura NEBA, el preu del bistream serà de <u>33€/mes</u>.</small>
         <br>
       </div>
     </div>
